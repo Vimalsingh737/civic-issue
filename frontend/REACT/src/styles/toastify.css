@@ -1,0 +1,42 @@
+/* Override toastify default variables */
+
+.Toastify__toast--success {
+  --toastify-icon-color-success: #10b981; /* green-500 */
+}
+
+.Toastify__toast--error {
+  --toastify-icon-color-error: #ef4444; /* red-500 */
+}
+
+.Toastify__toast--info {
+  --toastify-icon-color-info: #3b82f6; /* blue-500 */
+}
+
+/* Icon sizing */
+.Toastify__toast svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+/* Toast container styling */
+.Toastify__toast {
+  @apply rounded-lg shadow-lg font-medium text-white;
+}
+
+.Toastify__toast-body {
+  @apply text-sm;
+}
+
+/* Progress bar per type */
+.Toastify__toast--success .Toastify__progress-bar {
+  @apply bg-green-500;
+}
+
+.Toastify__toast--error .Toastify__progress-bar {
+  @apply bg-red-500;
+}
+
+.Toastify__toast--info .Toastify__progress-bar {
+  @apply bg-blue-500;
+}
